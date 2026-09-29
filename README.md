@@ -37,7 +37,7 @@
 * Please, check our [Code of Conduct](code_of_conduct.md)
 
 ### Privacy policy & Legal issues
-* We do not collect any kind of data: no cookies, no advertising platform, no analytics tools 
+
 * All trademarks are the property of their respective owners
 
 ### License
