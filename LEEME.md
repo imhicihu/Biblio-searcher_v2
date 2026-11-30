@@ -28,7 +28,7 @@
 
 ### ¿Con quién puedo contactar?
 * Propietario o administrador del repositorio
-    - Ponte en contacto con `imhicihu` en `gmail` punto `com`
+  - Ponte en contacto con `imhicihu` en `gmail` punto `com`
 
 ### Descargo de responsabilidad
 * Este repositorio tiene fines exclusivamente académicos. Está destinado a usos educativos y de investigación, y no debe utilizarse con fines comerciales
@@ -36,7 +36,8 @@
 ### Código de conducta
 * Por favor, consulta nuestro [Código de conducta](codigo_de_conducta.md)
 
-### Aspectos legales
+### Privacidad y aspectos legales
+* No hay ningún SDK de análisis, de notificación de fallos ni de seguimiento en ninguna parte del código fuente
 * Todas las marcas registradas son propiedad de sus respectivos titulares
 
 ### Licencia
