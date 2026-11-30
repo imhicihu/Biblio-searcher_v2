@@ -36,9 +36,8 @@
 ### Code of Conduct
 * Please, check our [Code of Conduct](code_of_conduct.md)
 
-### Privacy policy & Legal issues
+### Legal issues
 * All trademarks are the property of their respective owners
-* There is no analytics, crash reporter, or tracker SDK anywhere in the codebase
 
 ### License
 * The content of this project itself is licensed under the ![MIT License](images/MIT-license-green.png)
