@@ -36,8 +36,7 @@
 ### Código de conducta
 * Por favor, consulta nuestro [Código de conducta](codigo_de_conducta.md)
 
-### Privacidad y aspectos legales
-* No hay ningún SDK de análisis, de notificación de fallos ni de seguimiento en ninguna parte del código fuente
+### Aspectos legales
 * Todas las marcas registradas son propiedad de sus respectivos titulares
 
 ### Licencia
